@@ -4,7 +4,9 @@ This directory contains a **pre-purchase sample** from the PowakaData S&P 500 Po
 
 Release represented: **PIT-SP500-20260818-R3**
 
-Full commercial coverage: **2016-08-01 through 2026-08-18**
+Commercial coverage of the release represented by this sample: **2016-08-01 through 2026-08-18**
+
+This public sample remains pinned to **PIT-SP500-20260818-R3** for reproducible examples. It does not represent the latest commercial release. See the [S&P 500 dataset page](https://powakadata.com/sp500-point-in-time-membership.html?utm_source=github&utm_medium=referral&utm_campaign=research_suite&utm_content=sp500_sample_readme) for the current release, coverage, and package contents.
 
 The sample is intentionally incomplete. It is provided so researchers can inspect the schema, interval semantics, event structure, and reconstruction logic before purchasing the full dataset.
 
@@ -55,7 +57,15 @@ Ticker symbols are time-varying labels and should not be treated as permanent se
 
 See:
 
-`../../examples/reconstruct_sp500_universe.py`
+[Python universe reconstruction example](../../examples/reconstruct_sp500_universe.py)
+
+After cloning or downloading this repository, run from the repository root:
+
+```bash
+python3 examples/reconstruct_sp500_universe.py --date 2026-08-18
+```
+
+The example uses the Python standard library; no additional packages are required. It prints the sample boundary-check results and the active rows in the selected sample.
 
 The example:
 
@@ -71,7 +81,7 @@ Because this repository contains only a **selected sample**, the script does not
 
 The complete PowakaData S&P 500 Point-in-Time Historical Membership Dataset is available at:
 
-https://powakadata.com/
+[View the complete S&P 500 dataset and current release](https://powakadata.com/sp500-point-in-time-membership.html?utm_source=github&utm_medium=referral&utm_campaign=research_suite&utm_content=sp500_sample_readme)
 
 **Price:** USD 49 one-time
 
