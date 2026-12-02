@@ -78,3 +78,7 @@ powakadata-samples/
 ## Sample policy
 
 Only approved public samples are committed here. Full customer packages and unapproved provider records are not published. Where a public sample has not yet been approved, this repository links to the methodology/technical guide instead of fabricating example rows.
+
+## Research examples
+
+[Three checks before a historical equity backtest](research/historical-equity-backtest-checks/) covers BHP daily bars, AAPL close-price adjustments, and signal-date membership in the legacy Nasdaq-100 sample.
